@@ -1,0 +1,8 @@
+{
+  "name": "PFM - Platform Farsi Meeting",
+  "description": "A professional online classroom platform with AI assistance, PDF presentations, and role-based access.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
